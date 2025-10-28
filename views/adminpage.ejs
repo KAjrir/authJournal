@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page</title>
+</head>
+<body>
+    <form method='POST' action="/admin/delete-user">
+        <label for="delete">Delete User</label>
+        <input type="text" name="delete" id="delete">
+        <button type="submit">Delete</button>
+    </form>
+
+    <form method='POST' action="/admin/change-user">
+        <label for="field">Select Field</label>
+        <select name="field" id="field">
+            <option value="name">Name</option>
+            <option value="email">Email</option>
+            <option value="admin">Admin</option>
+        </select>
+
+        <label for="user">Select Field</label>
+        <select name="user" id="user">
+            <% if( locals.currentUsers ) { %>
+                <% currentUsers.forEach(user => { %>
+                    <option value="<%= user.id %>"><%= user.name %></option>
+            <% }) %>
+            <% } %>
+        </select>
+
+        <label for="data">Change User information: </label>
+        <input type="text" name="data" id="data">
+        <button type="submit">Change</button>
+    </form>
+
+</body>
+</html>

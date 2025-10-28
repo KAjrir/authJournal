@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding-bottom: 12px;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+a:hover{
+    text-decoration: underline;
+}
+
+
+ul{
+    height: 50px;
+}
+
+ul, li{
+    list-style: none;
+
+}
+
+li:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.login-form{
+    display: grid;
+    justify-content: center;
+    gap: 18px;
+}
+
+.special-a:hover{
+    text-decoration: underline;
+}
+
+.messages-container{
+    display: grid;
+    justify-content: center;
+    row-gap: 8px;
+}
+
+.message-card{
+    border: 1px solid rgb(99, 99, 99);
+    width: 300px;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 400px;
+    border: 2px solid black;
+    padding: 24px 18px;
+}
+
+button{
+    margin: 0 auto;
+    text-align: center;
+    padding: 4px 16px;
+}
+
+.error-message{
+    color: red;
+}
+
+.footer-card{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+}

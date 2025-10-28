@@ -1,0 +1,16 @@
+<div class="login-form">
+  <% if (locals.user) {%>
+    <h1>WELCOME BACK <%= user.name %></h1>
+    <p><a href="/new-message">Create a new post</a></p>
+  <% } %>
+
+  <div class="messages-container">
+      <% if(locals.messages) { %>
+            <% messages.forEach(message => { %>
+                <%- include('./partials/message-card', {message}) %>
+           <% }) %>
+        <% } else { %>
+            <h3>There aren't any  posts yet</h3>
+            <h3>Be the first!</h3>
+            <% } %>
+    </div>

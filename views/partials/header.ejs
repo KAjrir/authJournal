@@ -1,0 +1,19 @@
+<header>
+    <nav>
+        <ul>
+            <li><a href="/">Home</a></li>
+
+            <% if (!locals.user) { %>
+                <li><a href="/log-in">Log in</a></li>
+                <li><a href="/sign-up">Sign up</a></li>
+            <% } %>
+            <% if (locals.user) { %>
+                <% if (user.membership_status !== "VIP") {%>
+                    <li><a href="/membership">Get Membership</a></li>
+                <% } %>
+                <li><a href="/my-messages">My posts</a></li>
+                <li><a href="/log-out">LOG OUT</a></li>
+            <% } %>
+        </ul>
+    </nav>
+</header>

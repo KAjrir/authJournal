@@ -1,0 +1,10 @@
+<div class="login-form">
+    <form method="POST" action="/membership">
+        <h2>Secret Key: </h2>
+        <input type="text" name="passcode">
+        <button type="submit">Submit</button>
+    </form>
+    <% if (locals.error){ %>
+        <p class="error-message"><%= error %></p>
+    <% } %>
+</div>

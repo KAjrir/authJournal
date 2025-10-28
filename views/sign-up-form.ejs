@@ -1,0 +1,56 @@
+
+  <h1>Sign Up</h1>
+  <form action="/sign-up" method="POST">
+    <% if(locals.errors){ %>
+      <ul>
+        <% errors.forEach(error => { %>
+          <li><%= error.msg %></li>
+          <% }) %>
+
+        <% } %> 
+      </ul>
+      <div class="fullName">
+        <div class="label">
+          <label for="firstName">First name</label>
+          <input id="firstName" name="firstName" placeholder="First name" type="text" />
+        </div>
+        
+        <div class="label">
+          <label for="lastName">Last Name</label>
+          <input id="lastName" name="lastName" placeholder="Last name" type="text" />
+        </div>
+      </div>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" placeholder="email" type="text" />
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" />
+      
+      <button type="submit">Sign up</button>
+    </form>
+
+
+    <style>
+
+    .label{
+      display: grid;
+      gap: 8px;
+    }
+
+    .fullName{
+      display: flex;
+      gap: 8px;
+    }
+
+    body{
+      place-items: center;
+    }
+
+    button{
+      max-width: 20%;
+      margin: 0 auto;
+      text-align: center;
+      padding: 4px 16px;
+    }
+  </style>

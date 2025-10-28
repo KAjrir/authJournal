@@ -1,0 +1,12 @@
+
+    <div class="messages-container">
+        <h2>Posts</h2>
+
+        <% if (locals.messages) {%>
+            <% messages.forEach(message => { %>
+                <%- include('./partials/message-card-user', {message}) %>
+           <% }) %>
+        <% } else { %>
+            <h3>You don't have any posts yet</h3>
+            <% } %>
+    </div>
